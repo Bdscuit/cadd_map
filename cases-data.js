@@ -347,21 +347,27 @@ window.CADD_IMAGE_CREDITS = {
       "text": "Ruedas et al., ACS Bio Med Chem Au 2026, 6:353–367, Fig. 1 / 2 / 3；CC-BY-NC-ND 4.0；整图原样引用，仅课程学习非商业使用。",
       "links": [
         { "label": "许可", "href": "https://creativecommons.org/licenses/by-nc-nd/4.0/" },
-        { "label": "DOI", "href": "https://doi.org/10.1021/acsbiomedchemau.6c00047" }
+        { "label": "DOI", "href": "https://doi.org/10.1021/acsbiomedchemau.6c00047
+        
+        " }
       ]
     },
     {
       "label": "案例 03",
       "text": "依据 Zang et al., J Chem Inf Model 2022, 62, 3123–3132 的概念与数据重绘示意，非原文原图；原始版权归 ACS/原作者。",
       "links": [
-        { "label": "DOI", "href": "https://doi.org/10.1021/acs.jcim.2c00345" }
+        { "label": "DOI", "href": "https://doi.org/10.1021/acs.jcim.2c00345
+        
+        " }
       ]
     },
     {
       "label": "案例 04",
       "text": "依据 Wang et al., J Chem Inf Model 2024, 64, 4877–4896 的概念与数据重绘示意，非原文原图；原始版权归 ACS/原作者。",
       "links": [
-        { "label": "DOI", "href": "https://doi.org/10.1021/acs.jcim.4c00455" }
+        { "label": "DOI", "href": "https://doi.org/10.1021/acs.jcim.4c00455
+        
+        " }
       ]
     },
     {
@@ -380,8 +386,8 @@ window.CADD_IMAGE_CREDITS = {
       ]
     },
     {
-      "label": "二维码",
-      "text": "占位，待用户自行替换。"
+      "label": "网页搭建",
+      "text": "DeepSeek Harness,共消耗 423M token"
     }
   ],
   "note": "如版权方有异议，将替换为纯重绘示意。"
