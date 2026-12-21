@@ -358,6 +358,8 @@ window.CADD_IMAGE_CREDITS = {
       "links": [
         { "label": "DOI", "href": "https://doi.org/10.1021/acs.jcim.2c00345
         
+        
+        
         " }
       ]
     },
@@ -366,6 +368,8 @@ window.CADD_IMAGE_CREDITS = {
       "text": "依据 Wang et al., J Chem Inf Model 2024, 64, 4877–4896 的概念与数据重绘示意，非原文原图；原始版权归 ACS/原作者。",
       "links": [
         { "label": "DOI", "href": "https://doi.org/10.1021/acs.jcim.4c00455
+        
+        
         
         " }
       ]
@@ -385,10 +389,6 @@ window.CADD_IMAGE_CREDITS = {
         { "label": "官方下载页", "href": "https://xb.cpu.edu.cn/a1/5f/c9102a106847/page.psp" }
       ]
     },
-    {
-      "label": "网页搭建",
-      "text": "DeepSeek Harness,共消耗 423M token"
-    }
   ],
   "note": "如版权方有异议，将替换为纯重绘示意。"
 };
