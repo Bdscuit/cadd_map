@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从靶点到候选药：用一张可交互的知识地图，理清 CADD/AIDD 中 SBDD、LBDD、AIDD、虚拟筛选与干湿闭环的区别。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1120">
+  <title>从靶点到候选药：CADD 交互式知识地图</title>
+
+  <!-- 霞鹜文楷 Screen：来自 cdnjs；字体加载失败时使用 style.css 中的回退字体。 -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lxgw-wenkai-screen-webfont/1.7.0/style.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./cases-data.js" defer></script>
+  <script src="./main.js" defer></script>
+
+  <!-- 小型分子节点图标，不依赖额外请求。 -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1120'/%3E%3Cpath d='M23 32 43 23M23 32l20 11' stroke='%2364748B' stroke-width='3'/%3E%3Ccircle cx='23' cy='32' r='9' fill='%2360A5FA'/%3E%3Ccircle cx='44' cy='23' r='8' fill='%232DD4BF'/%3E%3Ccircle cx='44' cy='43' r='8' fill='%23FB7185'/%3E%3C/svg%3E">
+</head>
+<body id="top" class="has-toc">
+  <a class="skip-link" href="#knowledge-map">跳到知识地图</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-cluster">
+        <a class="cpu-emblem-link" href="https://www.cpu.edu.cn" target="_blank" rel="noopener noreferrer" aria-label="中国药科大学官网">
+          <img class="cpu-emblem cpu-emblem--header" src="./assets/cpu-emblem.png" width="28" height="28" alt="中国药科大学校徽" loading="eager" decoding="async">
+        </a>
+        <a class="brand" href="#top" aria-label="CADD 交互式知识地图，返回顶部">
+          <svg class="brand-mark" viewBox="0 0 44 36" aria-hidden="true" focusable="false">
+            <path d="M10 18 22 9l12 9M10 18l12 9 12-9M22 9v18" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="10" cy="18" r="4.5" fill="#60A5FA"/>
+            <circle cx="22" cy="9" r="3.8" fill="#2DD4BF"/>
+            <circle cx="34" cy="18" r="3.8" fill="#FBBF24"/>
+            <circle cx="22" cy="27" r="3.8" fill="#FB7185"/>
+          </svg>
+          <span class="brand-name">Bdscuit.github.io/cadd_map</span>
+          <span class="brand-tag">CADD交互式知识地图</span>
+        </a>
+      </div>
+
+      <!-- 术语表是站内链接；其余站外链接在新窗口打开，不传递来源信息。 -->
+      <nav class="top-nav" aria-label="全站导航">
+        <a href="./glossary.html">术语表</a>
+        <a href="https://www.cpu.edu.cn" target="_blank" rel="noopener noreferrer">中国药科大学官网 <span class="external-mark" aria-hidden="true">↗</span></a>
+        <a href="https://bdscuit.github.io" target="_blank" rel="noopener noreferrer">个人博客 <span class="external-mark" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 悬浮目录由 main.js 根据唯一的 tocSections 清单渲染；详情页不含此导航。 -->
+  <nav id="site-toc" class="site-toc" aria-label="页面目录"></nav>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>人工智能通识 · 期末课程设计</p>
+          <h1 id="hero-title">
+            <span class="hero-title-lead">从靶点到候选药：</span>
+            <span class="hero-title-main"><span class="title-unit">CADD</span> <span class="title-unit">交互式知识地图</span></span>
+          </h1>
+          <p class="hero-subtitle">把 CADD/AIDD 里常被混在一起的概念，按“基于结构 / 基于配体 / AI / 虚拟筛选 / 干湿闭环”拆开。悬停看节点在做什么、常用什么、哪里容易翻车。</p>
+
+          <div class="hero-actions">
+            <a class="primary-link" href="#knowledge-map">
+              <span>展开知识地图</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v11M4 9l4 4 4-4"/></svg>
+            </a>
+            <span class="hero-meta"><span class="status-dot" aria-hidden="true"></span>纯静态 · 无需登录</span>
+          </div>
+
+          <ul class="usage-hints" aria-label="操作提示">
+            <li><span class="hint-tag">HOVER</span><span>悬停节点，看它做什么</span></li>
+            <li><span class="hint-tag">CLICK</span><span>点击节点，筛下方案例</span></li>
+            <li><span class="hint-tag">QUIZ</span><span>八道自测，检验理解</span></li>
+          </ul>
+        </div>
+
+        <!-- 导览卡取代第一版的伪终端；按钮与其他节点共用同一套浮层。 -->
+        <aside class="hero-guide" aria-labelledby="guide-title">
+          <p class="hero-affiliation"><img class="cpu-emblem cpu-emblem--hero" src="./assets/cpu-emblem.png" width="22" height="22" alt="中国药科大学校徽" loading="eager" decoding="async"><span>中国药科大学 · 孟目的学院</span></p>
+          <div class="guide-topline">
+            <span class="guide-kicker">START HERE / 先看这里</span>
+            <span class="guide-count">3 个抓手</span>
+          </div>
+          <h2 id="guide-title">CADD 在做什么？</h2>
+          <ul class="guide-list">
+            <li class="guide-item" data-tone="sbdd">
+              <span class="guide-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" focusable="false"><path d="M5 6h11a7 7 0 0 1 0 14h-4.5"/><path d="M5 6v18h8.5"/><circle cx="18.5" cy="13" r="2.5" fill="currentColor" stroke="none"/><path d="M22.5 26h5M25 23.5v5"/></svg>
+              </span>
+              <div class="guide-item-body"><strong>SBDD</strong><span>有靶点口袋，做对接与 MD</span></div>
+            </li>
+            <li class="guide-item" data-tone="lbdd">
+              <span class="guide-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" focusable="false"><circle cx="7" cy="16" r="3.5"/><circle cx="20" cy="7" r="3.5"/><circle cx="21" cy="24" r="3.5"/><path d="m10.1 14.4 6.8-4.8M10.4 17.5l7.2 4.5M20 10.5v10"/></svg>
+              </span>
+              <div class="guide-item-body"><strong>LBDD</strong><span>没靶点结构，从活性配体找规律</span></div>
+            </li>
+            <li class="guide-item" data-tone="aidd">
+              <span class="guide-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" focusable="false"><circle cx="5" cy="7" r="2.3"/><circle cx="5" cy="25" r="2.3"/><circle cx="16" cy="16" r="3"/><circle cx="27" cy="6" r="2.3"/><circle cx="27" cy="26" r="2.3"/><path d="m7.2 8.2 5.9 5.6M7.2 23.8l5.9-5.6M18.8 14.4l6-6.2M18.8 17.6l6 6.2"/></svg>
+              </span>
+              <div class="guide-item-body"><strong>AIDD</strong><span>用模型预测、生成，再用实验闭环</span></div>
+            </li>
+          </ul>
+          <p class="guide-quote">计算给候选和排序，湿实验给证据。</p>
+          <button type="button" class="guide-action node-trigger" data-node="cadd" aria-haspopup="dialog" aria-controls="node-popover" aria-expanded="false">
+            <span>打开 CADD 总览</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <noscript>
+      <div class="container"><p class="no-script">这张知识地图、路线决策器、筛选漏斗、案例筛选、目录与自测需要启用 JavaScript 才能使用；请启用后刷新页面。</p></div>
+    </noscript>
+
+    <!-- 知识地图：各层节点由 main.js 中的 const nodes 渲染。 -->
+    <section class="section map-section" id="knowledge-map" aria-labelledby="map-heading">
+      <div class="container">
+        <header class="section-header map-header">
+          <div class="section-intro">
+            <p class="section-kicker"><span>01</span> INTERACTIVE MAP</p>
+            <h2 id="map-heading">把 CADD 拆成<span class="title-unit">一张</span>可以探索的地图</h2>
+            <p class="section-desc">一条虚拟筛选流程、三根方法支柱、一个干湿闭环。悬停或点击节点，查看它做什么、哪里容易错。</p>
+          </div>
+        </header>
+
+        <div class="map-legend" aria-label="读图图例">
+          <span class="legend-item legend-category"><i class="tone-dot tone-sbdd"></i>SBDD</span>
+          <span class="legend-item legend-category"><i class="tone-dot tone-lbdd"></i>LBDD</span>
+          <span class="legend-item legend-category"><i class="tone-dot tone-aidd"></i>AIDD</span>
+          <span class="legend-item legend-category"><i class="tone-dot tone-screen"></i>虚拟筛选</span>
+          <span class="legend-item legend-category"><i class="tone-dot tone-loop"></i>干湿闭环</span>
+          <span class="legend-item legend-line">
+            <svg viewBox="0 0 26 8" aria-hidden="true" focusable="false"><path d="M1 4h23"/></svg>流程
+          </span>
+          <span class="legend-item legend-line legend-line--dashed">
+            <svg viewBox="0 0 26 8" aria-hidden="true" focusable="false"><path d="M1 4h23"/></svg>实验反馈
+          </span>
+        </div>
+
+        <!-- 知识地图由 main.js 从 const nodes 生成；不依赖任何图表库。 -->
+        <div id="map-canvas" class="knowledge-map"></div>
+
+        <div class="map-footnote">
+          <p>工具名称仅作通识示例；点击节点后，下方只显示已经核对并建立关联的案例。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 路线决策器：只按 4 道必答题和 1 道可选约束给出学习起点，不是项目决策系统。 -->
+    <section class="section route-section" id="route-finder" aria-labelledby="route-heading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-intro">
+            <p class="section-kicker"><span>02</span> ROUTE FINDER</p>
+            <h2 id="route-heading">我该先看<span class="title-unit">哪条 CADD 路线？</span></h2>
+            <p class="section-desc">按你手里的数据和目标，给出一条学习/项目起点；这是学习导览，不是项目决策系统。</p>
+          </div>
+        </header>
+
+        <div class="route-layout">
+          <div class="route-form" id="route-form" role="group" aria-label="路线选择问题">
+            <div class="route-form-head">
+              <p class="route-form-note">选择最接近你手头情况的选项，可以随时改选。</p>
+              <p class="route-progress" id="route-progress">必答题 0 / 4</p>
+            </div>
+
+            <fieldset class="route-question" data-question="q1">
+              <legend class="route-question-title"><span class="route-qnum">Q1</span>你手头有靶点蛋白 3D 结构吗？<span class="route-tag">必答</span></legend>
+              <div class="route-options">
+                <button class="route-choice" type="button" data-question="q1" data-answer="experimental" aria-pressed="false">有实验结构</button>
+                <button class="route-choice" type="button" data-question="q1" data-answer="predicted" aria-pressed="false">只有预测结构</button>
+                <button class="route-choice" type="button" data-question="q1" data-answer="none" aria-pressed="false">完全没有</button>
+                <button class="route-choice" type="button" data-question="q1" data-answer="unsure" aria-pressed="false">不确定</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="route-question" data-question="q2">
+              <legend class="route-question-title"><span class="route-qnum">Q2</span>你有已知活性配体或 SAR 数据吗？<span class="route-tag">必答</span></legend>
+              <div class="route-options">
+                <button class="route-choice" type="button" data-question="q2" data-answer="many" aria-pressed="false">较多</button>
+                <button class="route-choice" type="button" data-question="q2" data-answer="few" aria-pressed="false">少量</button>
+                <button class="route-choice" type="button" data-question="q2" data-answer="none" aria-pressed="false">没有</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="route-question" data-question="q3">
+              <legend class="route-question-title"><span class="route-qnum">Q3</span>你有靶点或抗原氨基酸序列吗？<span class="route-tag">必答</span></legend>
+              <div class="route-options">
+                <button class="route-choice" type="button" data-question="q3" data-answer="yes" aria-pressed="false">有</button>
+                <button class="route-choice" type="button" data-question="q3" data-answer="no" aria-pressed="false">没有</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="route-question" data-question="q4">
+              <legend class="route-question-title"><span class="route-qnum">Q4</span>你更想先做什么？<span class="route-tag">必答</span></legend>
+              <div class="route-options">
+                <button class="route-choice" type="button" data-question="q4" data-answer="pose" aria-pressed="false">找结合 pose 与优化</button>
+                <button class="route-choice" type="button" data-question="q4" data-answer="ligand" aria-pressed="false">从配体找规律</button>
+                <button class="route-choice" type="button" data-question="q4" data-answer="generate" aria-pressed="false">生成全新分子或连接子</button>
+                <button class="route-choice" type="button" data-question="q4" data-answer="admet" aria-pressed="false">预测 ADMET 与成药性</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="route-question route-question--optional" data-question="q5">
+              <legend class="route-question-title"><span class="route-qnum">Q5</span>最在意什么？<span class="route-tag route-tag--optional">可选约束</span></legend>
+              <div class="route-options">
+                <button class="route-choice" type="button" data-question="q5" data-answer="precision" aria-pressed="false">3D 精度</button>
+                <button class="route-choice" type="button" data-question="q5" data-answer="speed" aria-pressed="false">速度</button>
+                <button class="route-choice" type="button" data-question="q5" data-answer="synthesizability" aria-pressed="false">可合成性</button>
+                <button class="route-choice" type="button" data-question="q5" data-answer="interpretability" aria-pressed="false">可解释性</button>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="route-result-wrap">
+            <aside class="route-result" id="route-result" aria-label="推荐路线"></aside>
+            <p class="sr-only" id="route-live" role="status" aria-live="polite" aria-atomic="true"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 虚拟筛选漏斗：10 个分子与属性全是教学示意数据，不代表真实活性或实验结果。 -->
+    <section class="section funnel-section" id="screening-funnel" aria-labelledby="funnel-heading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-intro">
+            <p class="section-kicker"><span>03</span> SCREENING FUNNEL</p>
+            <h2 id="funnel-heading">虚拟筛选漏斗：<span class="title-unit">10 个示意分子</span><span class="title-unit">怎么走到 3 个命中</span></h2>
+            <p class="section-desc">调节三个属性阈值与 PAINS 排除项，看看 10 个示意分子会在哪一步被留下或淘汰。</p>
+          </div>
+        </header>
+
+        <div class="funnel-disclaimer" role="note">
+          <span class="funnel-disclaimer-mark" aria-hidden="true">!</span>
+          <p><strong>教学示意数据</strong>，仅演示“库 → 粗筛 → 精筛 → 命中”的计数变化；不是实验结果、真实化合物活性或论文数据。</p>
+        </div>
+
+        <div class="funnel-layout">
+          <aside class="funnel-controls" aria-labelledby="funnel-controls-title">
+            <p class="funnel-kicker">FILTER SETTINGS</p>
+            <h3 id="funnel-controls-title">筛选条件</h3>
+
+            <div class="funnel-control">
+              <div class="funnel-control-label">
+                <label for="funnel-logp">LogP ≤</label>
+                <output id="funnel-logp-value" for="funnel-logp">4.0</output>
+              </div>
+              <input id="funnel-logp" class="funnel-range" type="range" min="1" max="6" step="0.1" value="4">
+              <div class="funnel-scale" aria-hidden="true"><span>1.0</span><span>6.0</span></div>
+            </div>
+
+            <div class="funnel-control">
+              <div class="funnel-control-label">
+                <label for="funnel-qed">QED ≥</label>
+                <output id="funnel-qed-value" for="funnel-qed">0.50</output>
+              </div>
+              <input id="funnel-qed" class="funnel-range" type="range" min="0.2" max="0.9" step="0.01" value="0.5">
+              <div class="funnel-scale" aria-hidden="true"><span>0.20</span><span>0.90</span></div>
+            </div>
+
+            <div class="funnel-control">
+              <div class="funnel-control-label">
+                <label for="funnel-sas">SAS ≤</label>
+                <output id="funnel-sas-value" for="funnel-sas">4.0</output>
+              </div>
+              <input id="funnel-sas" class="funnel-range" type="range" min="1" max="8" step="0.1" value="4">
+              <div class="funnel-scale" aria-hidden="true"><span>1.0</span><span>8.0</span></div>
+            </div>
+
+            <label class="funnel-check">
+              <input id="funnel-exclude-pains" type="checkbox" checked>
+              <span>排除 PAINS 警示结构</span>
+            </label>
+
+            <div class="funnel-control-actions">
+              <button class="funnel-button funnel-button--run" id="funnel-run" type="button">运行筛选</button>
+              <button class="button-quiet" id="funnel-reset" type="button">重置默认</button>
+            </div>
+
+            <p class="funnel-input-note">表内 LogP / QED / SAS / PAINS 均为<strong>教学示意值</strong>，不是 RDKit 实测或论文数据。</p>
+          </aside>
+
+          <div class="funnel-output">
+            <div class="funnel-output-head">
+              <p class="funnel-kicker">STAGE COUNTS</p>
+              <p class="funnel-summary" id="funnel-summary">当前条件：LogP ≤ 4.0 · QED ≥ 0.50 · SAS ≤ 4.0 · 排除 PAINS</p>
+            </div>
+            <ol class="funnel-stages" id="funnel-stages" role="status" aria-live="polite" aria-atomic="true" aria-label="当前筛选阶段计数">
+              <li class="funnel-stage"><span class="funnel-stage-label">库</span><strong class="funnel-stage-count" data-funnel-count="library">10</strong></li>
+              <li class="funnel-stage"><span class="funnel-stage-label">粗筛</span><strong class="funnel-stage-count" data-funnel-count="coarse">6</strong></li>
+              <li class="funnel-stage"><span class="funnel-stage-label">精筛</span><strong class="funnel-stage-count" data-funnel-count="fine">3</strong></li>
+              <li class="funnel-stage"><span class="funnel-stage-label">命中</span><strong class="funnel-stage-count" data-funnel-count="hit">3</strong></li>
+            </ol>
+            <p class="funnel-scroll-hint" id="funnel-scroll-hint"><span aria-hidden="true">←</span> 2 排 × 5 列，横向滑动或拖动下方滑动条查看全部 10 张卡 <span aria-hidden="true">→</span></p>
+            <div id="funnel-grid" class="funnel-card-grid" role="region" aria-label="10 个示意分子卡片，2 排 × 5 列" aria-describedby="funnel-scroll-hint" tabindex="0"></div>
+          </div>
+        </div>
+
+        <div class="funnel-bottom-actions">
+          <button class="funnel-button funnel-button--node" id="funnel-open-node" type="button">打开虚拟筛选流程节点 <span aria-hidden="true">→</span></button>
+          <a class="button-quiet" href="#cases">下一步：实验确认 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 案例区：索引卡展示速览插图；完整图集、来源与图注见各案例页。 -->
+    <section class="section cases-section" id="cases" aria-labelledby="cases-heading">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-intro">
+            <p class="section-kicker"><span>04</span> CASE INDEX</p>
+            <h2 id="cases-heading" tabindex="-1">把方法放回真实问题里</h2>
+            <p class="section-desc">四张公开文献案例的轻量索引：先看卡在哪与关键数据，再点击卡片进入完整案例页，查看图集、步骤化方法、局限、设计问答与文献。</p>
+          </div>
+        </header>
+
+        <div class="case-verified" role="note">
+          <span class="case-verified-mark" aria-hidden="true">✓</span>
+          <p id="case-verified-text">已核对 4 个公开文献案例 · 点击标签或地图节点筛选，点击卡片查看完整案例</p>
+        </div>
+
+        <div class="case-controls">
+          <div id="tag-filters" class="filter-row" role="group" aria-label="按案例标签筛选"></div>
+          <div class="case-result-row">
+            <p id="case-status" class="case-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <div id="case-scope" class="case-scope"></div>
+          </div>
+        </div>
+
+        <div id="case-grid" class="case-grid"></div>
+
+        <div id="case-empty" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" focusable="false"><circle cx="21" cy="21" r="12"/><path d="m31 31 10 10M15 21h12"/></svg>
+          </div>
+          <h3 id="empty-title">这里暂时没有关联案例</h3>
+          <p id="empty-desc"></p>
+          <button class="button-quiet" type="button" data-clear-filter>查看全部案例</button>
+        </div>
+
+        <p class="case-footnote">索引只展示摘要与关键数据；完整图集、来源、方法、设计问答与文献见各案例页。</p>
+      </div>
+    </section>
+
+    <!-- 自测：题目、选项与解析来自 main.js 中的 const quiz。 -->
+    <section class="section quiz-section" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="quiz-wrap">
+          <header class="section-header quiz-header">
+            <div class="section-intro">
+              <p class="section-kicker"><span>05</span> QUICK CHECK</p>
+              <h2 id="quiz-heading">八道小题，检验是否真的分清了</h2>
+              <p class="section-desc">八道单选题默认收起；展开后选择会立即锁定并显示解析，想再来一次可随时重置。</p>
+            </div>
+          </header>
+
+          <div class="quiz-panel">
+            <div class="quiz-toolbar">
+              <div class="quiz-progress-group">
+                <span class="quiz-toolbar-label">答题进度</span>
+                <strong id="quiz-progress">已完成 0 / 8</strong>
+                <div class="quiz-progress-track" aria-hidden="true"><span id="quiz-progress-bar"></span></div>
+              </div>
+              <span id="quiz-score" class="quiz-score">答对 0 题</span>
+              <button id="quiz-reset" class="quiz-reset" type="button" aria-disabled="true">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8a5.5 5.5 0 1 0 1.8-4.1M2.5 2v3.2h3.2"/></svg>
+                重置自测
+              </button>
+            </div>
+
+            <details id="quiz-fold" class="quiz-fold">
+              <summary class="quiz-fold-summary">
+                <span class="quiz-fold-copy">
+                  <span class="quiz-fold-title"><span class="quiz-fold-when-closed">展开八道小题</span><span class="quiz-fold-when-open">收起八道小题</span></span>
+                  <span class="quiz-fold-note">单选 · 选择后立即显示解析</span>
+                </span>
+              </summary>
+              <div id="quiz-list" class="quiz-list"></div>
+            </details>
+            <p id="quiz-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand brand--footer" href="#top" aria-label="返回页面顶部">
+            <svg class="brand-mark" viewBox="0 0 44 36" aria-hidden="true" focusable="false">
+              <path d="M10 18 22 9l12 9M10 18l12 9 12-9M22 9v18" fill="none" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="10" cy="18" r="4.5" fill="#60A5FA"/>
+              <circle cx="22" cy="9" r="3.8" fill="#2DD4BF"/>
+              <circle cx="34" cy="18" r="3.8" fill="#FBBF24"/>
+              <circle cx="22" cy="27" r="3.8" fill="#FB7185"/>
+            </svg>
+            <span class="brand-name">Bdscuit.github.io/cadd_map</span>
+          </a>
+          <p class="footer-about-text">关于本站：课程设计作品。概念内容基于公开文献与个人学习整理，案例数据已核对。AI 辅助网页实现、文字润色以及节点缩略图和 03/04 重绘示意图的绘制；详情页图片按图注列出来源与许可，重绘图为教学示意，非原文原图。</p>
+          <div class="footer-credit">
+            <img class="cpu-emblem cpu-emblem--footer" src="./assets/cpu-emblem.png" width="32" height="32" alt="中国药科大学校徽" loading="lazy" decoding="async">
+            <p>中国药科大学 · 孟目的学院<br><span>药学拔尖创新班</span></p>
+            <span class="footer-motto">校训 · 精业济群</span>
+          </div>
+          <div class="footer-credit">
+            <img class="cpu-emblem--footer" src="./assets/avatar-icon.png" width="32" height="32" alt="头像" loading="lazy" decoding="async">
+            <p>Bdscuit<br><span>本站作者（能工智人）</span></p>
+            <span class="footer-motto">一般药兵</span>
+          </div>
+        </div>
+
+        <div class="footer-references" id="references">
+          <h2 class="footer-heading">参考文献 <span>REFERENCES</span></h2>
+          <p class="footer-note">四条公开文献对应上方四张案例；完整作者、题名与 DOI 见各卡片。</p>
+          <ol class="reference-list">
+            <li><span>01</span>Su A, Luo Y, Zhang C, Duan H. Sci Rep. 2025;15:20525. DOI: 10.1038/s41598-025-05555-3</li>
+            <li><span>02</span>Ruedas P, Gruss H, Hempelmann A, et al. ACS Bio Med Chem Au. 2026;6:353–367. DOI: 10.1021/acsbiomedchemau.6c00047</li>
+            <li><span>03</span>Zang Y, Tai L, Hu Y, et al. J Chem Inf Model. 2022;62(12):3123–3132. DOI: 10.1021/acs.jcim.2c00345</li>
+            <li><span>04</span>Wang L, Hou J, Cao P, et al. J Chem Inf Model. 2024;64(12):4877–4896. DOI: 10.1021/acs.jcim.4c00455</li>
+          </ol>
+        </div>
+
+        <div class="footer-connect">
+          <h2 class="footer-heading">找到这里 <span>LINKS</span></h2>
+          <ul class="footer-links">
+            <li><a href="./glossary.html">术语表 <span aria-hidden="true">→</span></a></li>
+            <li><a href="https://www.cpu.edu.cn" target="_blank" rel="noopener noreferrer">中国药科大学官网 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://bdscuit.github.io" target="_blank" rel="noopener noreferrer">个人博客 <span aria-hidden="true">↗</span></a></li>
+          </ul>
+          <figure class="qr-figure">
+            <img src="./assets/qr-blog.png" width="116" height="116" alt="我的个人博客二维码" loading="lazy" decoding="async">
+            <figcaption><strong>参观我的个人博客</strong><span>无限掌中置，刹那成永恒。</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div id="site-credits"></div>
+
+      <div class="footer-bottom">
+        <p>诚信说明：不编造制作过程与测试记录，不虚构案例数据或文献，不公开真实姓名、学号、邮箱等个人隐私。</p>
+        <p class="footer-copy">© 2026 Bdscuit <span aria-hidden="true">·</span> 课程设计作品</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 移动端目录：<dialog> 负责原生焦点约束；条目由 main.js 与桌面目录共用同一清单。 -->
+  <button id="toc-mobile-toggle" class="toc-mobile-toggle" type="button" aria-controls="toc-drawer" aria-expanded="false" aria-haspopup="dialog">
+    <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+    <span>目录</span>
+  </button>
+  <dialog id="toc-drawer" class="toc-drawer" aria-labelledby="toc-drawer-title">
+    <div class="toc-drawer-panel">
+      <div class="toc-drawer-head">
+        <p id="toc-drawer-title" class="toc-drawer-title"><span>CONTENTS</span> / 目录</p>
+        <button class="toc-drawer-close" type="button" aria-label="关闭页面目录">×</button>
+      </div>
+      <nav id="toc-drawer-nav" class="toc-drawer-nav" aria-label="页面目录"></nav>
+    </div>
+  </dialog>
+
+  <!-- 全站共用一个节点浮层；内容、位置和固定状态由 main.js 管理。 -->
+  <div id="node-popover" class="node-popover" role="dialog" aria-modal="false" aria-labelledby="node-popover-title" tabindex="-1" hidden>
+    <span id="popover-arrow" class="popover-arrow" aria-hidden="true"></span>
+    <div id="popover-content"></div>
+    <div class="popover-footer">
+      <button class="popover-case-link" type="button" data-action="view-cases">
+        <span>查看下方案例</span>
+        <span class="case-link-meta"><span id="popover-case-count"></span><span aria-hidden="true">↓</span></span>
+      </button>
+      <a class="popover-glossary-link" href="./glossary.html">查看术语表 <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</body>
+</html>

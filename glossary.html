@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CADD 交互式知识地图术语速查：CADD、SBDD、LBDD、分子对接、MD、MM-GBSA、FEP、ADMET 等术语的一句话定义、常见边界与案例入口。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1120">
+  <title>术语速查 / GLOSSARY · CADD 交互式知识地图</title>
+
+  <!-- 霞鹜文楷 Screen：来自 cdnjs；字体加载失败时使用 style.css 中的回退字体。 -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lxgw-wenkai-screen-webfont/1.7.0/style.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./cases-data.js" defer></script>
+  <script src="./glossary-data.js" defer></script>
+  <script src="./glossary.js" defer></script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1120'/%3E%3Cpath d='M23 32 43 23M23 32l20 11' stroke='%2364748B' stroke-width='3'/%3E%3Ccircle cx='23' cy='32' r='9' fill='%2360A5FA'/%3E%3Ccircle cx='44' cy='23' r='8' fill='%232DD4BF'/%3E%3Ccircle cx='44' cy='43' r='8' fill='%23FB7185'/%3E%3C/svg%3E">
+</head>
+<body class="glossary-page">
+  <a class="skip-link" href="#glossary-main">跳到术语速查</a>
+
+  <header class="case-topbar glossary-topbar">
+    <div class="container case-topbar-inner">
+      <nav class="case-backlinks" aria-label="返回导航">
+        <a href="./index.html"><span aria-hidden="true">←</span> 返回主页</a>
+        <a href="./index.html#knowledge-map"><span aria-hidden="true">←</span> 返回知识地图</a>
+      </nav>
+      <p class="case-topbar-current">
+        <span class="case-topbar-slot">GLOSSARY</span>
+        <span class="case-topbar-state">术语速查</span>
+      </p>
+    </div>
+  </header>
+
+  <main id="glossary-main" class="glossary-main" aria-labelledby="glossary-heading">
+    <div class="container">
+      <header class="glossary-hero">
+        <p class="glossary-kicker">TERMS / QUICK REFERENCE</p>
+        <h1 id="glossary-heading">术语速查 <span>/ GLOSSARY</span></h1>
+        <p class="glossary-lead">30 个常用术语的一句话定义与边界提示。先分清“它是什么”，再判断它能说明什么、不能说明什么。</p>
+      </header>
+
+      <section class="glossary-controls" aria-label="搜索与分类筛选">
+        <form id="glossary-search-form" class="glossary-search" role="search">
+          <label class="glossary-search-label" for="glossary-search">搜索术语</label>
+          <div class="glossary-search-row">
+            <div class="glossary-search-field">
+              <span class="glossary-search-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" focusable="false"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+              </span>
+              <input id="glossary-search" class="glossary-search-input" type="search" name="q" placeholder="中文 / English / 缩写 / 别名" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="glossary-search-hint">
+            </div>
+            <button id="glossary-clear" class="glossary-clear" type="button" disabled>清空</button>
+          </div>
+          <p id="glossary-search-hint" class="glossary-search-hint">例如：MM-GBSA、AlphaBind、自由能微扰、RL。空格与连字符不影响匹配。</p>
+        </form>
+
+        <div class="glossary-filter-block">
+          <span class="glossary-filter-label" id="glossary-filter-label">按分类筛选</span>
+          <div id="glossary-categories" class="glossary-categories" role="group" aria-labelledby="glossary-filter-label"></div>
+        </div>
+
+        <div class="glossary-result-row">
+          <p id="glossary-status" class="glossary-status" role="status" aria-live="polite" aria-atomic="true">显示 0 / 30 个术语</p>
+          <span class="glossary-result-hint">搜索与分类可以同时使用</span>
+        </div>
+      </section>
+
+      <section class="glossary-results" aria-label="术语卡片">
+        <div id="glossary-list" class="glossary-grid"></div>
+        <div id="glossary-empty" class="glossary-empty" role="status" hidden>
+          <p class="glossary-empty-kicker">NO MATCH</p>
+          <h2>没有匹配的术语</h2>
+          <p id="glossary-empty-message">可以换中文、英文全称、缩写或别名搜索。</p>
+          <button id="glossary-empty-clear" class="button-quiet" type="button" disabled>清空搜索与筛选</button>
+        </div>
+        <noscript>
+          <p class="no-script">术语速查需要启用 JavaScript 才能搜索和筛选；请启用后刷新页面，或返回主页阅读知识地图。</p>
+        </noscript>
+      </section>
+    </div>
+  </main>
+
+  <footer class="glossary-footer">
+    <div class="container glossary-footer-inner">
+      <p class="glossary-footer-brand"><span>Bdscuit.github.io/cadd_map</span><span>课程设计作品 · © 2026 bdscuit</span></p>
+      <nav class="glossary-footer-links" aria-label="术语表页脚导航">
+        <a href="./index.html">返回主页</a>
+        <a href="./index.html#knowledge-map">打开知识地图</a>
+        <a href="./index.html#cases">案例索引</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
