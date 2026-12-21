@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="c3-title c3-desc">
+  <title id="c3-title">Chroman：HTRF IC50 与 SPR Kd 对比条形图</title>
+  <desc id="c3-desc">深色双面板条形图：HTRF IC50 为 BMS-202 102.8 nM、BMS-1016 37.2 nM、(R)-C27 18.66 nM；SPR Kd 为 (R)-C27 43.7 nM。两种实验分别绘制，不同轴。</desc>
+  <defs>
+    <pattern id="c3-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.09"/>
+    </pattern>
+    <marker id="c3-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0B1120"/>
+  <rect width="1200" height="675" fill="url(#c3-dots)"/>
+  <rect x="24" y="24" width="1152" height="627" rx="28" fill="none" stroke="#273852" stroke-width="2"/>
+  <path d="M64 55 H104" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="62" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="start" font-weight="700" letter-spacing="2">CASE 04 / CHROMAN · REDRAWN CHART</text>
+  <rect x="902" y="38" width="246" height="44" rx="22.0" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/><text x="1025.0" y="65.44" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle" font-weight="700">REDRAWN / 重绘示意</text>
+  <text x="64" y="124" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="43" text-anchor="start" font-weight="700">活性与结合：HTRF IC₅₀ / SPR Kd 对比</text>
+  <text x="66" y="164" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start">BMS-202、BMS-1016 与 (R)-C27 的实测抑制活性；右侧单独显示 (R)-C27 的 SPR Kd</text>
+  <rect x="54" y="190" width="1092" height="416" rx="28" fill="#0D192A" stroke="#273852" stroke-width="1.5"/>
+  
+    <path d="M754 224 V558" stroke="#273852" stroke-width="2"/>
+    <text x="89" y="229" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="start" font-weight="700">HTRF · IC₅₀（nM）</text>
+    <text x="89" y="260" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">PD-1/PD-L1 抑制 · 越低越强</text>
+    <path d="M410 248 V522 M527.5 248 V522 M645 248 V522" stroke="#7288A1" stroke-opacity="0.22" stroke-width="1.5"/>
+
+    <text x="88" y="339" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start" font-weight="700">BMS-202</text>
+    <rect x="410" y="306" width="235" height="44" rx="9" fill="#60A5FA" fill-opacity="0.34"/>
+    <text x="657" y="337" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="23" text-anchor="start" font-weight="700">102.8</text>
+    <text x="88" y="421" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start" font-weight="700">BMS-1016</text>
+    <rect x="410" y="388" width="85" height="44" rx="9" fill="#60A5FA" fill-opacity="0.52"/>
+    <text x="507" y="419" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="23" text-anchor="start" font-weight="700">37.2</text>
+    <text x="88" y="504" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start" font-weight="700">(R)-C27</text>
+    <rect x="410" y="471" width="42.7" height="44" rx="9" fill="#2DD4BF" fill-opacity="0.88"/>
+    <text x="465" y="502" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="23" text-anchor="start" font-weight="700">18.66</text>
+    <path d="M410 522 H645" stroke="#7288A1" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="410" y="552" fill="#7288A1" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="middle">0</text>
+    <text x="527.5" y="552" fill="#7288A1" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="middle">50</text>
+    <text x="645" y="552" fill="#7288A1" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="middle">100</text>
+
+    <text x="801" y="229" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="start" font-weight="700">SPR · Kd（nM）</text>
+    <text x="801" y="260" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">与 PD-L1 直接结合 · (R)-C27</text>
+    <text x="856" y="333" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="18" text-anchor="start">(R)-C27 · 单独指标条形</text>
+    <path d="M856 412 H1084" stroke="#7288A1" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="856" y="344" width="199.7" height="58" rx="13" fill="#2DD4BF" fill-opacity="0.88"/>
+    <text x="956" y="382" fill="#0B1120" font-family="Consolas,'JetBrains Mono',monospace" font-size="30" text-anchor="middle" font-weight="700">43.7 nM</text>
+    <path d="M856 287 V412 M1084 287 V412" stroke="#7288A1" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 8"/>
+    <text x="856" y="449" fill="#7288A1" font-family="Consolas,'JetBrains Mono',monospace" font-size="17">0</text>
+    <text x="1084" y="449" fill="#7288A1" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="end">50</text>
+    <text x="972" y="497" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="middle">更低 = 更强结合</text>
+    <text x="89" y="588" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="start">HTRF 与 SPR 为不同的实验指标、不同刻度，不直接比较条形长度。</text>
+    
+  <text x="64" y="648" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">依据 Wang et al., J Chem Inf Model 2024 · 数值重绘示意，非原文原图</text>
+</svg>

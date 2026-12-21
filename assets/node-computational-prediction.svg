@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-computational-prediction nd-computational-prediction">
+  <title id="nt-computational-prediction">计算预测：终端屏幕与数据流</title>
+  <desc id="nd-computational-prediction">一台显示器内有终端提示符、数据条和节点连接，表达计算预测。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FB7185"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FB7185" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FB7185" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FB7185" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FB7185" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <rect x="73" y="72" width="315" height="197" rx="22" fill="#FB7185" fill-opacity="0.05"/>
+      <path d="M170 269 V293 M294 269 V293 M146 297 H318" stroke-width="10" stroke-opacity="0.7"/>
+      <path d="M108 128 L128 143 L108 158" stroke-width="12"/>
+      <rect x="143" y="151" width="35" height="7" rx="3.5" fill="#FB7185" stroke="none"/>
+      <rect x="192" y="118" width="155" height="12" rx="6" fill="#FB7185" fill-opacity="0.2" stroke="none"/>
+      <rect x="190" y="167" width="105" height="12" rx="6" fill="#FB7185" fill-opacity="0.16" stroke="none"/>
+      <rect x="190" y="200" width="135" height="12" rx="6" fill="#FB7185" fill-opacity="0.13" stroke="none"/>
+      <circle cx="342" cy="195" r="11" fill="#FB7185" stroke="none"/>
+      <circle cx="312" cy="230" r="9" fill="#FB7185" stroke="none" fill-opacity="0.7"/>
+      <circle cx="368" cy="229" r="9" fill="#FB7185" stroke="none" fill-opacity="0.7"/>
+      <path d="M342 206 L314 227 M352 201 L367 220" stroke-width="5" stroke-opacity="0.55"/>
+      <path d="M126 197 C150 173 167 179 185 158 C199 146 214 138 247 131" stroke-width="8" stroke-opacity="0.5"/>
+    </g>
+  </g>
+</svg>

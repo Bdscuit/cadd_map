@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="c1-title c1-desc">
+  <title id="c1-title">Chroman：BMS-1016 到色满类 (R)-C27 的关环设计示意</title>
+  <desc id="c1-desc">深色示意图：BMS-1016 的联芳基和柔性醚链通过 ring-close 形成色满环，得到构象受限的 (R)-C27。</desc>
+  <defs>
+    <pattern id="c1-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.09"/>
+    </pattern>
+    <marker id="c1-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0B1120"/>
+  <rect width="1200" height="675" fill="url(#c1-dots)"/>
+  <rect x="24" y="24" width="1152" height="627" rx="28" fill="none" stroke="#273852" stroke-width="2"/>
+  <path d="M64 55 H104" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="62" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="start" font-weight="700" letter-spacing="2">CASE 04 / CHROMAN · REDRAWN SCHEMATIC</text>
+  <rect x="902" y="38" width="246" height="44" rx="22.0" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/><text x="1025.0" y="65.44" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle" font-weight="700">REDRAWN / 重绘示意</text>
+  <text x="64" y="124" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="43" text-anchor="start" font-weight="700">ring-close：从柔性链到色满环</text>
+  <text x="66" y="164" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start">BMS-1016 → 色满类 (R)-C27 · 构象限制策略</text>
+  <rect x="54" y="190" width="1092" height="416" rx="28" fill="#0D192A" stroke="#273852" stroke-width="1.5"/>
+  
+    <text x="86" y="247" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="26" text-anchor="start" font-weight="700">BMS-1016</text>
+    <text x="86" y="279" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="19" text-anchor="start">联芳基 + 柔性链</text>
+    <polygon points="146.0,333.0 181.5,353.5 181.5,394.5 146.0,415.0 110.5,394.5 110.5,353.5" fill="#60A5FA" fill-opacity="0.13" stroke="#60A5FA" stroke-width="10"/>
+    <polygon points="238.0,333.0 273.5,353.5 273.5,394.5 238.0,415.0 202.5,394.5 202.5,353.5" fill="#60A5FA" fill-opacity="0.13" stroke="#60A5FA" stroke-width="10"/>
+    <path d="M180 374 H203" stroke="#60A5FA" stroke-width="8"/>
+    <path d="M279 374 L314 414 L347 376 L380 413 L412 378 L444 410" fill="none" stroke="#60A5FA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="316" cy="417" r="14" fill="#0D192A" stroke="#60A5FA" stroke-width="4"/>
+    <text x="316" y="424" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="18" text-anchor="middle" font-weight="700">O</text>
+    <text x="372" y="530" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="19" text-anchor="middle">柔性醚链</text>
+    <path d="M300 530 H398" stroke="#60A5FA" stroke-opacity="0.25" stroke-width="2"/>
+
+    <path d="M492 367 C524 335 560 335 590 367" fill="none" stroke="#FBBF24" stroke-width="5" marker-end="url(#c1-arrow)"/>
+    <text x="545" y="324" fill="#FBBF24" font-family="Consolas,'JetBrains Mono',monospace" font-size="24" text-anchor="middle" font-weight="700">ring-close</text>
+    <text x="545" y="398" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="19" text-anchor="middle">关环 / 构象限制</text>
+    <text x="545" y="431" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle">锁定活性构象</text>
+
+    <polygon points="770.0,315.0 812.4,339.5 812.4,388.5 770.0,413.0 727.6,388.5 727.6,339.5" fill="#2DD4BF" fill-opacity="0.1" stroke="#2DD4BF" stroke-width="11"/>
+    <polygon points="857.0,356.0 899.4,380.5 899.4,429.5 857.0,454.0 814.6,429.5 814.6,380.5" fill="#2DD4BF" fill-opacity="0.1" stroke="#2DD4BF" stroke-width="11"/>
+    <circle cx="820" cy="318" r="20" fill="#0D192A" stroke="#2DD4BF" stroke-width="3"/>
+    <text x="820" y="328" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="middle" font-weight="700">O</text>
+    <path d="M690 398 C711 416 735 426 765 439" stroke="#2DD4BF" stroke-width="8" stroke-linecap="round"/>
+    <text x="913" y="449" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="start" font-weight="700">色满环</text>
+    <text x="913" y="480" fill="#E6EDF3" font-family="Consolas,'JetBrains Mono',monospace" font-size="27" text-anchor="start" font-weight="700">(R)-C27</text>
+    <text x="913" y="511" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">构象受限 · 手性中心</text>
+    <path d="M935 364 C956 344 982 346 1004 367" fill="none" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="6 8"/>
+    <text x="976" y="334" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle">设计方向</text>
+    <text x="92" y="586" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="start">简化骨架：仅示意“关环限制柔性”的设计逻辑，非完整结构式；不描摹 ACS 原图。</text>
+    
+  <text x="64" y="648" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">依据 Wang et al., J Chem Inf Model 2024 · 概念重绘示意，非原文原图</text>
+</svg>

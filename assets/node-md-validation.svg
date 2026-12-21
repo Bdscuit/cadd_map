@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-md-validation nd-md-validation">
+  <title id="nt-md-validation">MD 验证：RMSD 收敛曲线</title>
+  <desc id="nd-md-validation">坐标轴和多条轨迹曲线逐渐收敛为一条平稳的 RMSD 曲线，底部散布采样点。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#60A5FA"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#60A5FA" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#60A5FA" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#60A5FA" fill-opacity="0.42"/>
+  <g fill="none" stroke="#60A5FA" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g>
+      <text x="86" y="69" fill="#60A5FA" font-family="Consolas, monospace" font-size="20" font-weight="700">RMSD</text>
+      <g stroke-width="10">
+        <path d="M99 91 V282 H421" stroke-width="9" stroke-opacity="0.75"/>
+        <path d="M101 187 H418 M101 133 H418 M101 241 H418" stroke-width="3" stroke-opacity="0.2"/>
+        <path d="M113 250 C144 220 155 174 183 162 C213 149 216 177 246 174 C276 170 288 193 316 165 C346 135 368 160 399 154" stroke-width="7" stroke-opacity="0.25"/>
+        <path d="M114 236 C145 205 161 157 190 147 C221 136 229 158 259 156 C294 153 306 173 334 153 C359 135 384 139 404 136" stroke-width="6" stroke-opacity="0.34"/>
+        <path d="M112 252 C146 192 167 175 197 177 C228 180 244 165 271 168 C296 170 318 173 345 165 C365 159 390 157 407 154" stroke-width="11"/>
+      </g>
+      <circle cx="117" cy="232" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="130" cy="207" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="145" cy="220" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="168" cy="186" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="190" cy="199" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="212" cy="171" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="243" cy="180" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="265" cy="159" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="288" cy="169" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="309" cy="157" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="338" cy="164" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="363" cy="155" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="389" cy="160" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/><circle cx="401" cy="155" r="6" fill="#60A5FA" stroke="none" fill-opacity="0.62"/>
+      <circle cx="407" cy="154" r="10" fill="#60A5FA" stroke="none"/>
+    </g>
+  </g>
+</svg>

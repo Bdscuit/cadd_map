@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-affinity-prediction nd-affinity-prediction">
+  <title id="nt-affinity-prediction">亲和力预测：排序条与分数</title>
+  <desc id="nd-affinity-prediction">四条水平条形从上到下逐渐变短，右侧有向上的排序箭头。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#2DD4BF" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#2DD4BF" fill-opacity="0.42"/>
+  <g fill="none" stroke="#2DD4BF" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g>
+      <path d="M76 286 H414" stroke="#2DD4BF" stroke-width="6" stroke-opacity="0.25"/>
+      <rect x="98" y="96" width="245" height="31" rx="15.5" fill="#2DD4BF" fill-opacity="0.86" stroke="none"/><rect x="98" y="150" width="195" height="31" rx="15.5" fill="#2DD4BF" fill-opacity="0.56" stroke="none"/><rect x="98" y="204" width="140" height="31" rx="15.5" fill="#2DD4BF" fill-opacity="0.37" stroke="none"/><rect x="98" y="258" width="92" height="31" rx="15.5" fill="#2DD4BF" fill-opacity="0.24" stroke="none"/>
+      <circle cx="67" cy="111.5" r="9" fill="#2DD4BF" stroke="none" fill-opacity="0.96"/><circle cx="67" cy="165.5" r="9" fill="#2DD4BF" stroke="none" fill-opacity="0.66"/><circle cx="67" cy="219.5" r="9" fill="#2DD4BF" stroke="none" fill-opacity="0.47"/><circle cx="67" cy="273.5" r="9" fill="#2DD4BF" stroke="none" fill-opacity="0.33999999999999997"/>
+      <path d="M418 88 V277" stroke="#2DD4BF" stroke-width="6" stroke-opacity="0.35" marker-end="url(#arr)"/>
+      <rect x="360" y="88" width="12" height="31" rx="6" fill="#2DD4BF" fill-opacity="0.9" stroke="none"/>
+    </g>
+  </g>
+</svg>

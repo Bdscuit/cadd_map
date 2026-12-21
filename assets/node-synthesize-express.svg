@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-synthesize-express nd-synthesize-express">
+  <title id="nt-synthesize-express">合成与表达：烧瓶与细胞</title>
+  <desc id="nd-synthesize-express">左侧是装有液体和气泡的锥形瓶，右侧是带细胞核的圆形细胞，中间有虚线箭头。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FB7185"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FB7185" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FB7185" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FB7185" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FB7185" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="11">
+      <path d="M133 78 H179 V137 L242 258 Q252 281 228 282 H84 Q60 281 70 258 L133 137 Z" fill="#FB7185" fill-opacity="0.06"/>
+      <path d="M106 214 Q151 193 209 219 L229 253 Q235 267 222 268 H91 Q78 267 84 253 Z" fill="#FB7185" fill-opacity="0.16" stroke="none"/>
+      <circle cx="120" cy="193" r="9" fill="#FB7185" stroke="none" fill-opacity="0.75"/>
+      <circle cx="156" cy="172" r="7" fill="#FB7185" stroke="none" fill-opacity="0.6"/>
+      <circle cx="182" cy="197" r="8" fill="#FB7185" stroke="none" fill-opacity="0.7"/>
+      <circle cx="144" cy="236" r="6" fill="#FB7185" stroke="none" fill-opacity="0.55"/>
+      <path d="M267 180 H297" stroke-width="8" stroke-dasharray="8 10" marker-end="url(#arr)" stroke-opacity="0.65"/>
+      <circle cx="365" cy="190" r="64" fill="#FB7185" fill-opacity="0.07"/>
+      <circle cx="357" cy="184" r="26" fill="#FB7185" fill-opacity="0.28" stroke-width="9"/>
+      <circle cx="339" cy="239" r="7" fill="#FB7185" stroke="none" fill-opacity="0.75"/>
+      <circle cx="389" cy="226" r="6" fill="#FB7185" stroke="none" fill-opacity="0.55"/>
+    </g>
+  </g>
+</svg>

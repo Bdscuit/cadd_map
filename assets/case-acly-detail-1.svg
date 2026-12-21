@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="a1-title a1-desc">
+  <title id="a1-title">ACLY：NDI-091143 到大环化合物 2 的关环示意</title>
+  <desc id="a1-desc">深色示意图：NDI-091143 的 U 型开放构象通过 ring-closing 连接成构象受限的大环化合物 2。</desc>
+  <defs>
+    <pattern id="a1-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.09"/>
+    </pattern>
+    <marker id="a1-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0B1120"/>
+  <rect width="1200" height="675" fill="url(#a1-dots)"/>
+  <rect x="24" y="24" width="1152" height="627" rx="28" fill="none" stroke="#273852" stroke-width="2"/>
+  <path d="M64 55 H104" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="62" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="start" font-weight="700" letter-spacing="2">CASE 03 / ACLY · REDRAWN SCHEMATIC</text>
+  <rect x="902" y="38" width="246" height="44" rx="22.0" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/><text x="1025.0" y="65.44" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle" font-weight="700">REDRAWN / 重绘示意</text>
+  <text x="64" y="124" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="43" text-anchor="start" font-weight="700">构象限制：从 U 型开口到大环化</text>
+  <text x="66" y="164" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start">NDI-091143 → ring-closing → 大环化合物 2</text>
+  <rect x="54" y="190" width="1092" height="416" rx="28" fill="#0D192A" stroke="#273852" stroke-width="1.5"/>
+  
+    <text x="86" y="245" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="25" font-weight="700">NDI-091143</text>
+    <text x="86" y="277" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="19">开放 U 型 · 柔性较高</text>
+
+    <polygon points="163.0,312.0 202.8,335.0 202.8,381.0 163.0,404.0 123.2,381.0 123.2,335.0" fill="#60A5FA" fill-opacity="0.13" stroke="#60A5FA" stroke-width="11"/>
+    <polygon points="350.0,312.0 389.8,335.0 389.8,381.0 350.0,404.0 310.2,381.0 310.2,335.0" fill="#60A5FA" fill-opacity="0.13" stroke="#60A5FA" stroke-width="11"/>
+    <path d="M163 405 C176 483 217 528 258 531 C300 528 339 483 350 405" fill="none" stroke="#60A5FA" stroke-width="18" stroke-linecap="round"/>
+    <g fill="#60A5FA">
+      <circle cx="169" cy="435" r="7"/><circle cx="203" cy="495" r="7"/><circle cx="258" cy="531" r="8"/>
+      <circle cx="312" cy="495" r="7"/><circle cx="344" cy="435" r="7"/>
+    </g>
+    <text x="255" y="565" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="20" text-anchor="middle">开放构象</text>
+
+    <path d="M442 367 C472 343 499 344 525 365" fill="none" stroke="#FBBF24" stroke-width="5" marker-end="url(#a1-arrow)"/>
+    <text x="530" y="321" fill="#FBBF24" font-family="Consolas,'JetBrains Mono',monospace" font-size="24" text-anchor="middle" font-weight="700">ring-closing</text>
+    <text x="530" y="390" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="19" text-anchor="middle">关环 / 构象限制</text>
+    <text x="530" y="421" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle">在开口区域连接</text>
+
+    <polygon points="765.0,312.0 804.8,335.0 804.8,381.0 765.0,404.0 725.2,381.0 725.2,335.0" fill="#60A5FA" fill-opacity="0.13" stroke="#60A5FA" stroke-width="11"/>
+    <polygon points="952.0,312.0 991.8,335.0 991.8,381.0 952.0,404.0 912.2,381.0 912.2,335.0" fill="#60A5FA" fill-opacity="0.13" stroke="#60A5FA" stroke-width="11"/>
+    <path d="M765 405 C778 483 819 528 860 531 C902 528 941 483 952 405" fill="none" stroke="#60A5FA" stroke-width="18" stroke-linecap="round"/>
+    <g fill="#60A5FA">
+      <circle cx="771" cy="435" r="7"/><circle cx="805" cy="495" r="7"/><circle cx="860" cy="531" r="8"/>
+      <circle cx="914" cy="495" r="7"/><circle cx="946" cy="435" r="7"/>
+    </g>
+    <path d="M807 313 C833 250 884 250 910 313" fill="none" stroke="#2DD4BF" stroke-width="12" stroke-linecap="round"/>
+    <path d="M823 302 C838 279 879 279 894 302" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-opacity="0.45"/>
+    <text x="859" y="243" fill="#2DD4BF" font-family="Consolas,'JetBrains Mono',monospace" font-size="18" text-anchor="middle" font-weight="700">new linker</text>
+    <text x="860" y="565" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="20" text-anchor="middle">大环化合物 2 · 构象受限</text>
+    <text x="860" y="592" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="15" text-anchor="middle">简化骨架，非结构式</text>
+    
+  <text x="64" y="648" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">依据 Zang et al., J Chem Inf Model 2022 · 概念/数据重绘示意，非原文原图</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-coarse-screening nd-coarse-screening">
+  <title id="nt-coarse-screening">粗筛：分子进入漏斗</title>
+  <desc id="nd-coarse-screening">三个分子骨架落在漏斗上方，分子被漏斗粗筛并留下少量候选。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FBBF24" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FBBF24" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FBBF24" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FBBF24" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <polygon points="160.0,62.0 177.3,72.0 177.3,92.0 160.0,102.0 142.7,92.0 142.7,72.0" stroke-width="7" fill="{c}" fill-opacity="0.18"/>
+      <polygon points="238.0,55.0 256.2,65.5 256.2,86.5 238.0,97.0 219.8,86.5 219.8,65.5" stroke-width="7" fill="{c}" fill-opacity="0.28"/>
+      <polygon points="316.0,64.0 332.5,73.5 332.5,92.5 316.0,102.0 299.5,92.5 299.5,73.5" stroke-width="7" fill="{c}" fill-opacity="0.18"/>
+      <path d="M103 111 H377 L293 239 V287 H187 V239 Z" fill="#FBBF24" fill-opacity="0.06"/>
+      <path d="M240 146 V226" stroke-width="6" stroke-opacity="0.42" marker-end="url(#arr)"/>
+      <circle cx="213" cy="166" r="8" fill="#FBBF24" stroke="none" fill-opacity="0.8"/>
+      <circle cx="245" cy="197" r="7" fill="#FBBF24" stroke="none" fill-opacity="0.7"/>
+      <circle cx="257" cy="230" r="6" fill="#FBBF24" stroke="none" fill-opacity="0.55"/>
+      <circle cx="218" cy="318" r="10" fill="#FBBF24" stroke="none"/>
+      <circle cx="261" cy="318" r="10" fill="#FBBF24" stroke="none" fill-opacity="0.7"/>
+    </g>
+  </g>
+</svg>

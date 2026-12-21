@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-admet-prediction nd-admet-prediction">
+  <title id="nt-admet-prediction">ADMET 预测：雷达图</title>
+  <desc id="nd-admet-prediction">一个五边形雷达网格上覆盖着半透明的不规则数据多边形，五个顶点标着 A、D、M、E、T。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#2DD4BF" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#2DD4BF" fill-opacity="0.42"/>
+  <g fill="none" stroke="#2DD4BF" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="7">
+      <g fill="none" stroke="#2DD4BF" stroke-opacity="0.34" stroke-width="4">
+        <polygon points="240.0,81.0 344.6,157.0 304.7,280.0 175.3,280.0 135.4,157.0"/>
+        <polygon points="240.0,118.4 309.0,168.6 282.7,249.7 197.3,249.7 171.0,168.6"/>
+        <polygon points="240.0,154.7 274.5,179.8 261.3,220.4 218.7,220.4 205.5,179.8"/>
+        <path d="M240 191 L240.0 81.0 M240 191 L344.6 157.0 M240 191 L304.7 280.0 M240 191 L175.3 280.0 M240 191 L135.4 157.0 " stroke-width="3" stroke-opacity="0.24"/>
+      </g>
+      <polygon points="240.0,88.7 320.6,164.8 277.5,242.6 187.0,264.0 169.9,168.2" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="11"/>
+      <circle cx="240.0" cy="88.7" r="9" fill="#2DD4BF" stroke="none"/><circle cx="320.6" cy="164.8" r="9" fill="#2DD4BF" stroke="none"/><circle cx="277.5" cy="242.6" r="9" fill="#2DD4BF" stroke="none"/><circle cx="187.0" cy="264.0" r="9" fill="#2DD4BF" stroke="none"/><circle cx="169.9" cy="168.2" r="9" fill="#2DD4BF" stroke="none"/>
+      <text x="240.0" y="51.0" fill="#2DD4BF" font-family="Consolas, monospace" font-size="23" font-weight="700" text-anchor="middle">A</text><text x="380.8" y="153.3" fill="#2DD4BF" font-family="Consolas, monospace" font-size="23" font-weight="700" text-anchor="middle">D</text><text x="327.0" y="318.7" fill="#2DD4BF" font-family="Consolas, monospace" font-size="23" font-weight="700" text-anchor="middle">M</text><text x="153.0" y="318.7" fill="#2DD4BF" font-family="Consolas, monospace" font-size="23" font-weight="700" text-anchor="middle">E</text><text x="99.2" y="153.3" fill="#2DD4BF" font-family="Consolas, monospace" font-size="23" font-weight="700" text-anchor="middle">T</text>
+    </g>
+  </g>
+</svg>

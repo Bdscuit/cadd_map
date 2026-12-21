@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-data-feedback nd-data-feedback">
+  <title id="nt-data-feedback">数据反馈：数据表与循环箭头</title>
+  <desc id="nd-data-feedback">中央是一张数据表，上下两条弧形箭头首尾相接，形成数据回流闭环。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FB7185"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FB7185" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FB7185" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FB7185" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FB7185" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <rect x="137" y="127" width="207" height="139" rx="18" fill="#FB7185" fill-opacity="0.06" stroke-width="10"/>
+      <path d="M160 169 H320 M160 212 H320 M160 252 H320" stroke-width="4" stroke-opacity="0.35"/>
+      <path d="M216 154 V260 M268 154 V260 M292 154 V260" stroke-width="4" stroke-opacity="0.25"/>
+      <circle cx="181" cy="149" r="5" fill="#FB7185" stroke="none" fill-opacity="0.8"/>
+      <circle cx="240" cy="149" r="5" fill="#FB7185" stroke="none" fill-opacity="0.8"/>
+      <circle cx="305" cy="149" r="5" fill="#FB7185" stroke="none" fill-opacity="0.8"/>
+      <path d="M94 115 C135 55 287 45 369 93" stroke-width="9" stroke-opacity="0.75" marker-end="url(#arr)"/>
+      <path d="M391 263 C343 319 177 320 94 270" stroke-width="9" stroke-opacity="0.75" marker-end="url(#arr)"/>
+      <circle cx="172" cy="233" r="6" fill="#FB7185" stroke="none" fill-opacity="0.65"/>
+      <circle cx="238" cy="231" r="6" fill="#FB7185" stroke="none" fill-opacity="0.65"/>
+      <circle cx="297" cy="228" r="6" fill="#FB7185" stroke="none" fill-opacity="0.65"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="cl-title cl-desc">
+  <title id="cl-title">Linker-GPT 案例索引速览：ADC 连接子生成</title>
+  <desc id="cl-desc">深色背景上的连接子概念线稿，作为 Linker-GPT 案例索引的速览插图；不是论文原图，也不是真实实验数据图。</desc>
+
+  <defs>
+    <linearGradient id="cl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10263A"/>
+      <stop offset="0.56" stop-color="#0D1828"/>
+      <stop offset="1" stop-color="#0C1422"/>
+    </linearGradient>
+    <radialGradient id="cl-glow" cx="0.78" cy="0.42" r="0.46">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cl-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#cl-bg)"/>
+  <rect width="800" height="450" fill="url(#cl-dots)"/>
+  <rect width="800" height="450" fill="url(#cl-glow)"/>
+  <rect x="24" y="24" width="752" height="402" rx="20" fill="none" stroke="#3A5267" stroke-width="1.25" stroke-dasharray="6 10"/>
+
+  <text x="48" y="70" fill="#62D8CA" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.2">CASE 01 / LINKER-GPT</text>
+  <text x="48" y="126" fill="#E4EEF8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="37" font-weight="700">Linker-GPT</text>
+  <text x="48" y="162" fill="#A9BED3" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="20">ADC 连接子生成 · 案例索引速览</text>
+
+  <!-- 抽象连接子概念线稿：仅作案例主题速览，不代表论文中的真实结构或结果。 -->
+  <g transform="translate(514 87)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="78" height="46" rx="13" fill="#0A1622" stroke="#60A5FA" stroke-width="2"/>
+    <rect x="138" y="58" width="78" height="46" rx="13" fill="#0A1622" stroke="#FBBF24" stroke-width="2"/>
+    <path d="M78 23h13q17 0 17 17v8q0 15 15 15h15" stroke="#2DD4BF" stroke-width="3"/>
+    <path d="M100 39c6-12 12-12 18 0s12 12 18 0 12-12 18 0" stroke="#2DD4BF" stroke-width="2" stroke-dasharray="4 5"/>
+    <circle cx="39" cy="23" r="4" fill="#60A5FA"/>
+    <circle cx="177" cy="81" r="4" fill="#FBBF24"/>
+    <g fill="none" stroke="#7B93AD" stroke-width="1.3">
+      <path d="M14 77h58M14 90h38"/>
+      <path d="M147 123h54"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="48" y="338" width="226" height="42" rx="21" fill="#0A1522" stroke="#3D5A6A" stroke-width="1.2"/>
+    <circle cx="70" cy="359" r="4" fill="#2DD4BF"/>
+    <text x="84" y="365" fill="#BFE8E3" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="17" font-weight="700">案例索引速览</text>
+    <text x="48" y="405" fill="#7890A8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13">抽象概念速览，非论文原图；完整图集与来源见详情页。</text>
+  </g>
+</svg>

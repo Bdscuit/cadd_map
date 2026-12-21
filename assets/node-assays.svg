@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-assays nd-assays">
+  <title id="nt-assays">实验检测：检测板与响应曲线</title>
+  <desc id="nd-assays">左侧为多孔检测板，部分微孔亮起；右侧坐标轴上有逐渐上升的 S 形检测曲线。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FB7185"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FB7185" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FB7185" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FB7185" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FB7185" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="10">
+      <rect x="46" y="95" width="185" height="176" rx="22" fill="#FB7185" fill-opacity="0.045" stroke-width="11"/>
+      <circle cx="83" cy="137" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="124" cy="137" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="165" cy="137" r="10" fill="#FB7185" fill-opacity="0.92" stroke="none"/><circle cx="206" cy="137" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="83" cy="184" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="124" cy="184" r="10" fill="#FB7185" fill-opacity="0.92" stroke="none"/><circle cx="165" cy="184" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="206" cy="184" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="83" cy="231" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="124" cy="231" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/><circle cx="165" cy="231" r="10" fill="#FB7185" fill-opacity="0.92" stroke="none"/><circle cx="206" cy="231" r="10" stroke-width="5" stroke-opacity="0.5" fill="#FB7185" fill-opacity="0.08"/>
+      <path d="M285 107 V282 H427" stroke-width="9" stroke-opacity="0.75"/>
+      <path d="M290 251 C313 246 322 228 333 202 C344 176 356 172 374 158 C391 145 405 137 422 133" stroke-width="11"/>
+      <circle cx="333" cy="202" r="7" fill="#FB7185" stroke="none"/>
+      <circle cx="374" cy="158" r="7" fill="#FB7185" stroke="none"/>
+      <circle cx="422" cy="133" r="7" fill="#FB7185" stroke="none"/>
+    </g>
+  </g>
+</svg>

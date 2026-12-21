@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-target-structure nd-target-structure">
+  <title id="nt-target-structure">靶点结构：蛋白质与口袋</title>
+  <desc id="nd-target-structure">不规则的蛋白质轮廓中央有一个深色的结合口袋，表现靶点结构。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#60A5FA"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#60A5FA" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#60A5FA" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#60A5FA" fill-opacity="0.42"/>
+  <g fill="none" stroke="#60A5FA" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <path d="M112 196 C108 140 148 98 206 94 C216 64 270 52 303 76 C341 63 380 96 382 130 C423 157 418 235 385 268 C363 296 322 301 290 290 C262 318 211 316 178 290 C136 273 112 237 112 196 Z" fill="#60A5FA" fill-opacity="0.10"/>
+      <path d="M186 193 C186 158 212 135 242 135 C273 135 300 159 300 191 C300 224 272 251 239 250 C211 250 187 224 186 193 Z" fill="#101722" stroke-width="9" stroke-opacity="0.86"/>
+      <path d="M312 154 C335 140 357 157 350 181 C344 204 314 220 289 211" fill="none" stroke-width="8" stroke-opacity="0.5"/>
+      <circle cx="341" cy="249" r="10" fill="#60A5FA" stroke="none" fill-opacity="0.65"/>
+      <circle cx="131" cy="236" r="9" fill="#60A5FA" stroke="none" fill-opacity="0.55"/>
+    </g>
+  </g>
+</svg>

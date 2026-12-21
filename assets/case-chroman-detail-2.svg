@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="c2-title c2-desc">
+  <title id="c2-title">Chroman：(R)-C27 在 PD-L1 二聚体界面的药效团与对接模式简化示意</title>
+  <desc id="c2-desc">深色示意图：PD-L1 二聚体界面上，(R)-C27 的联芳基埋入口袋，芳香连接核与吡啶分别面向 Tyr56A、Tyr56B 和 Tyr123A，极性尾链伸向溶剂暴露区。</desc>
+  <defs>
+    <pattern id="c2-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.09"/>
+    </pattern>
+    <marker id="c2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0B1120"/>
+  <rect width="1200" height="675" fill="url(#c2-dots)"/>
+  <rect x="24" y="24" width="1152" height="627" rx="28" fill="none" stroke="#273852" stroke-width="2"/>
+  <path d="M64 55 H104" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="62" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="start" font-weight="700" letter-spacing="2">CASE 04 / CHROMAN · REDRAWN SCHEMATIC</text>
+  <rect x="902" y="38" width="246" height="44" rx="22.0" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/><text x="1025.0" y="65.44" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle" font-weight="700">REDRAWN / 重绘示意</text>
+  <text x="64" y="124" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="43" text-anchor="start" font-weight="700">PD-L1 二聚体界面：联芳基与极性尾链</text>
+  <text x="66" y="164" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start">(R)-C27 结合模式简化 · 联芳基 / 芳香连接核 / 极性尾链</text>
+  <rect x="54" y="190" width="1092" height="416" rx="28" fill="#0D192A" stroke="#273852" stroke-width="1.5"/>
+  
+    <ellipse cx="392" cy="363" rx="298" ry="187" fill="#60A5FA" fill-opacity="0.055" stroke="#60A5FA" stroke-opacity="0.23" stroke-width="2"/>
+    <ellipse cx="802" cy="414" rx="304" ry="186" fill="#A78BFA" fill-opacity="0.045" stroke="#A78BFA" stroke-opacity="0.22" stroke-width="2"/>
+    <text x="138" y="260" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="22" text-anchor="start" font-weight="700" letter-spacing="1">PD-L1 A</text>
+    <text x="968" y="566" fill="#A78BFA" font-family="Consolas,'JetBrains Mono',monospace" font-size="22" text-anchor="start" font-weight="700" letter-spacing="1">PD-L1 B</text>
+
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="306.0,337.0 336.3,354.5 336.3,389.5 306.0,407.0 275.7,389.5 275.7,354.5" fill="#60A5FA" fill-opacity="0.16" stroke="#60A5FA" stroke-width="9"/>
+      <polygon points="390.0,337.0 420.3,354.5 420.3,389.5 390.0,407.0 359.7,389.5 359.7,354.5" fill="#60A5FA" fill-opacity="0.16" stroke="#60A5FA" stroke-width="9"/>
+      <path d="M336 372 H360" stroke="#60A5FA" stroke-width="7"/>
+      <path d="M425 372 L471 337" stroke="#2DD4BF" stroke-width="8"/>
+      <polygon points="518.0,329.0 548.3,346.5 548.3,381.5 518.0,399.0 487.7,381.5 487.7,346.5" fill="#2DD4BF" fill-opacity="0.13" stroke="#2DD4BF" stroke-width="9"/>
+      <path d="M553 364 L602 392" stroke="#2DD4BF" stroke-width="8"/>
+      <polygon points="647.0,348.0 677.3,365.5 677.3,400.5 647.0,418.0 616.7,400.5 616.7,365.5" fill="#2DD4BF" fill-opacity="0.13" stroke="#2DD4BF" stroke-width="9"/>
+      <path d="M682 383 L726 357" stroke="#2DD4BF" stroke-width="8"/>
+      <path d="M750 340 L787 370 L814 343 L849 374 L886 349 L917 382 L950 356 L982 382" fill="none" stroke="#2DD4BF" stroke-width="8"/>
+    </g>
+    <text x="315" y="464" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="middle" font-weight="700">联芳基</text>
+    <text x="518" y="438" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="20" text-anchor="middle" font-weight="700">芳香连接核</text>
+    <text x="647" y="458" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="20" text-anchor="middle" font-weight="700">吡啶</text>
+    <text x="900" y="462" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="19" text-anchor="middle" font-weight="700">极性尾链 → 溶剂暴露区</text>
+
+    <g fill="none" stroke="#FBBF24" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round">
+      <path d="M273 318 C285 316 295 322 307 331"/>
+      <path d="M520 269 L520 328"/>
+      <path d="M787 269 C734 293 692 326 664 349"/>
+    </g>
+    <rect x="143" y="295" width="130" height="38" rx="19.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.42" stroke-width="1.5"/><text x="208.0" y="320.12" fill="#FBBF24" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="18" text-anchor="middle" font-weight="700">Tyr56A</text>
+    <rect x="470" y="231" width="128" height="38" rx="19.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.42" stroke-width="1.5"/><text x="534.0" y="256.12" fill="#FBBF24" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="18" text-anchor="middle" font-weight="700">Tyr56B</text>
+    <rect x="740" y="275" width="142" height="38" rx="19.0" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.42" stroke-width="1.5"/><text x="811.0" y="300.12" fill="#FBBF24" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="18" text-anchor="middle" font-weight="700">Tyr123A</text>
+    <text x="252" y="285" fill="#FBBF24" font-family="Consolas,'JetBrains Mono',monospace" font-size="16" text-anchor="middle" font-weight="700">π–π</text>
+    <text x="548" y="305" fill="#FBBF24" font-family="Consolas,'JetBrains Mono',monospace" font-size="16" text-anchor="middle" font-weight="700">π–π</text>
+    <text x="704" y="298" fill="#FBBF24" font-family="Consolas,'JetBrains Mono',monospace" font-size="16" text-anchor="middle" font-weight="700">π–π</text>
+    <text x="874" y="518" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="middle">多重氢键</text>
+    <text x="90" y="583" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="start">结合模式据文献文字描述简化；残基标签保留 A/B 链编号。</text>
+    
+  <text x="64" y="648" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">依据 Wang et al., J Chem Inf Model 2024 · 概念重绘示意，非原文原图</text>
+</svg>

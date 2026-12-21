@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-hit-lead-pcc nd-hit-lead-pcc">
+  <title id="nt-hit-lead-pcc">命中、先导与 PCC：四级递进</title>
+  <desc id="nd-hit-lead-pcc">四个圆角胶囊从左下到右上逐级升高并变宽，表现从命中、先导到临床前候选的递进。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FBBF24" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FBBF24" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FBBF24" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FBBF24" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="10">
+      <path d="M69 299 H413" stroke-width="6" stroke-opacity="0.25"/>
+      <rect x="76" y="232" width="66" height="30" rx="15" fill="#FBBF24" fill-opacity="0.14"/>
+      <rect x="151" y="192" width="80" height="34" rx="17" fill="#FBBF24" fill-opacity="0.2"/>
+      <rect x="242" y="148" width="94" height="38" rx="19" fill="#FBBF24" fill-opacity="0.28"/>
+      <rect x="345" y="98" width="96" height="44" rx="22" fill="#FBBF24" fill-opacity="0.48" stroke-width="11"/>
+      <circle cx="393" cy="120" r="9" fill="#FBBF24" stroke="none"/>
+      <path d="M89 257 H129 M169 225 H212 M263 186 H314 M368 141 H416" stroke-width="5" stroke-opacity="0.45"/>
+    </g>
+  </g>
+</svg>

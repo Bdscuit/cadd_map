@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-lead-optimization nd-lead-optimization">
+  <title id="nt-lead-optimization">先导优化：天平与配体权重</title>
+  <desc id="nd-lead-optimization">一架天平两端各托着大小不同的配体圆点，横梁和立柱构成优化权衡的图标。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#60A5FA"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#60A5FA" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#60A5FA" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#60A5FA" fill-opacity="0.42"/>
+  <g fill="none" stroke="#60A5FA" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <path d="M76 205 Q140 268 204 205" fill="#60A5FA" fill-opacity="0.09"/>
+      <path d="M276 205 Q340 268 404 205" fill="#60A5FA" fill-opacity="0.09"/>
+      <path d="M112 132 L87 205 M112 132 L135 205 M368 132 L343 205 M368 132 L395 205" stroke-width="8" stroke-opacity="0.65"/>
+      <path d="M106 132 H374" stroke-width="14"/>
+      <path d="M240 132 V285 M169 295 H311" stroke-width="14"/>
+      <circle cx="240" cy="112" r="15" fill="#60A5FA" stroke="none"/>
+      <circle cx="121" cy="232" r="15" fill="#60A5FA" fill-opacity="0.78" stroke="none"/>
+      <circle cx="151" cy="239" r="11" fill="#60A5FA" fill-opacity="0.5" stroke="none"/>
+      <circle cx="370" cy="234" r="23" fill="#60A5FA" fill-opacity="0.52" stroke="none"/>
+    </g>
+  </g>
+</svg>

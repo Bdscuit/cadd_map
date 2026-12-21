@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-cadd nd-cadd">
+  <title id="nt-cadd">CADD 总览：分子结构与屏幕</title>
+  <desc id="nd-cadd">深色线框的电脑屏幕中放着一个分子结构，表达计算机辅助药物发现的总览概念。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#A9BBD2"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#A9BBD2" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#A9BBD2" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#A9BBD2" fill-opacity="0.42"/>
+  <g fill="none" stroke="#A9BBD2" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <rect x="100" y="78" width="280" height="176" rx="21" fill="#A9BBD2" fill-opacity="0.06"/>
+      <path d="M180 255 V290 M300 255 V290 M156 296 H324" stroke-opacity="0.7"/>
+      <polygon points="204.0,126.0 236.9,145.0 236.9,183.0 204.0,202.0 171.1,183.0 171.1,145.0" stroke-width="12"/>
+      <path d="M237 146 L266 129 M241 177 L270 190" stroke-width="10"/>
+      <circle cx="276" cy="123" r="13" fill="#A9BBD2" stroke="none"/>
+      <circle cx="281" cy="198" r="13" fill="#A9BBD2" stroke="none"/>
+      <circle cx="242" cy="211" r="8" fill="#A9BBD2" stroke="none" fill-opacity="0.7"/>
+      <path d="M204 126 V202 M166 145 L240 182 M166 183 L240 146" stroke-width="6" stroke-opacity="0.38"/>
+    </g>
+  </g>
+</svg>

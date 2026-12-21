@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="ca-title ca-desc">
+  <title id="ca-title">ACLY 大环抑制剂案例索引速览：大环化设计</title>
+  <desc id="ca-desc">深色背景上的大环分子概念线稿，作为 ACLY 大环抑制剂案例索引的速览插图；不是论文原图，也不是真实实验数据图。</desc>
+
+  <defs>
+    <linearGradient id="ca-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13243B"/>
+      <stop offset="0.56" stop-color="#0D1828"/>
+      <stop offset="1" stop-color="#0C1422"/>
+    </linearGradient>
+    <radialGradient id="ca-glow" cx="0.76" cy="0.45" r="0.48">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ca-teal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ca-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#ca-bg)"/>
+  <rect width="800" height="450" fill="url(#ca-dots)"/>
+  <rect width="800" height="450" fill="url(#ca-glow)"/>
+  <circle cx="598" cy="188" r="135" fill="url(#ca-teal)"/>
+  <rect x="24" y="24" width="752" height="402" rx="20" fill="none" stroke="#3A4F6B" stroke-width="1.25" stroke-dasharray="6 10"/>
+
+  <text x="48" y="70" fill="#8FC4FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.2">CASE 03 / ACLY</text>
+  <text x="48" y="126" fill="#E4EEF8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="37" font-weight="700">ACLY 大环抑制剂</text>
+  <text x="48" y="162" fill="#A9BED3" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="20">构象限制关环 + ADMET 预测 · 案例索引速览</text>
+
+  <!-- 抽象大环概念线稿：仅作案例主题速览，不代表真实化合物结构。 -->
+  <g transform="translate(568 114)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-47 1-26-32 16-39 50-16 51 23 18 46-24 40-47 14Z" stroke="#60A5FA" stroke-width="2.4"/>
+    <path d="m-2 23 19-9 13 13 16-8M-26-32l-14-15M51 23l19 10M16-39l9-13" stroke="#2DD4BF" stroke-width="2"/>
+    <circle cx="-47" cy="1" r="5" fill="#60A5FA"/>
+    <circle cx="51" cy="23" r="5" fill="#2DD4BF"/>
+    <circle cx="16" cy="-39" r="4" fill="#FBBF24"/>
+    <circle cx="18" cy="46" r="4" fill="#60A5FA"/>
+    <circle cx="-4" cy="18" r="3.5" fill="#E6EDF3"/>
+  </g>
+
+  <g>
+    <rect x="48" y="338" width="226" height="42" rx="21" fill="#0A1522" stroke="#3D526C" stroke-width="1.2"/>
+    <circle cx="70" cy="359" r="4" fill="#60A5FA"/>
+    <text x="84" y="365" fill="#C5DEFA" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="17" font-weight="700">案例索引速览</text>
+    <text x="48" y="405" fill="#7890A8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13">抽象概念速览，非论文原图；完整图集与来源见详情页。</text>
+  </g>
+</svg>

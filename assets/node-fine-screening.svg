@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-fine-screening nd-fine-screening">
+  <title id="nt-fine-screening">精筛：漏斗与曲线复核</title>
+  <desc id="nd-fine-screening">左侧漏斗中留下少量分子，右侧坐标轴上是一条逐渐收敛的复核曲线。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FBBF24" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FBBF24" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FBBF24" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FBBF24" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <path d="M54 98 H255 L203 218 V277 H104 V218 Z" fill="#FBBF24" fill-opacity="0.06"/>
+      <circle cx="95" cy="128" r="8" fill="#FBBF24" stroke="none"/>
+      <circle cx="153" cy="150" r="7" fill="#FBBF24" stroke="none" fill-opacity="0.8"/>
+      <circle cx="175" cy="184" r="6" fill="#FBBF24" stroke="none" fill-opacity="0.6"/>
+      <path d="M302 100 V282 H425" stroke-width="9" stroke-opacity="0.72"/>
+      <path d="M303 153 H422 M303 200 H422 M303 247 H422" stroke-width="3" stroke-opacity="0.22"/>
+      <path d="M295 252 C319 244 325 194 345 184 C361 176 371 220 390 204 C405 191 409 146 424 132" stroke-width="11"/>
+      <circle cx="312" cy="244" r="7" fill="#FBBF24" stroke="none"/>
+      <circle cx="345" cy="184" r="7" fill="#FBBF24" stroke="none"/>
+      <circle cx="390" cy="204" r="7" fill="#FBBF24" stroke="none"/>
+      <circle cx="422" cy="134" r="7" fill="#FBBF24" stroke="none"/>
+    </g>
+  </g>
+</svg>

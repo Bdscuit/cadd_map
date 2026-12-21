@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-molecule-generation nd-molecule-generation">
+  <title id="nt-molecule-generation">分子生成：SMILES 到分子结构</title>
+  <desc id="nd-molecule-generation">左侧是写有 SMILES 的输入面板，虚线箭头指向右侧生成的多分支分子骨架。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#2DD4BF"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#2DD4BF" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#2DD4BF" fill-opacity="0.42"/>
+  <g fill="none" stroke="#2DD4BF" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="10">
+      <rect x="55" y="116" width="172" height="112" rx="22" fill="#2DD4BF" fill-opacity="0.07" stroke-width="9"/>
+      <text x="77" y="160" fill="#2DD4BF" font-family="Consolas, 'Courier New', monospace" font-size="23" font-weight="700" letter-spacing="1.5">SMILES</text>
+      <text x="77" y="199" fill="#2DD4BF" font-family="Consolas, 'Courier New', monospace" font-size="29" font-weight="700" letter-spacing="2">C-C-O</text>
+      <path d="M242 171 H287" stroke-width="8" stroke-dasharray="8 10" marker-end="url(#arr)"/>
+      <polygon points="350.0,130.0 382.9,149.0 382.9,187.0 350.0,206.0 317.1,187.0 317.1,149.0" stroke-width="12"/>
+      <path d="M316 145 L297 128 M384 148 L402 131 M388 193 L409 211 M318 195 L300 217" stroke-width="10"/>
+      <circle cx="291" cy="122" r="11" fill="#2DD4BF" stroke="none"/>
+      <circle cx="407" cy="123" r="11" fill="#2DD4BF" stroke="none"/>
+      <circle cx="414" cy="218" r="11" fill="#2DD4BF" stroke="none"/>
+      <circle cx="295" cy="225" r="11" fill="#2DD4BF" stroke="none"/>
+    </g>
+  </g>
+</svg>

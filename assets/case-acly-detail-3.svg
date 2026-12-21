@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="a3-title a3-desc">
+  <title id="a3-title">ACLY：HLMs 半衰期对比条形图</title>
+  <desc id="a3-desc">深色条形图：NDI-091143 在人肝微粒体中的半衰期为 3.36 分钟，大环化合物 2 为 531.22 分钟。</desc>
+  <defs>
+    <pattern id="a3-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.09"/>
+    </pattern>
+    <marker id="a3-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0B1120"/>
+  <rect width="1200" height="675" fill="url(#a3-dots)"/>
+  <rect x="24" y="24" width="1152" height="627" rx="28" fill="none" stroke="#273852" stroke-width="2"/>
+  <path d="M64 55 H104" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="62" fill="#60A5FA" font-family="Consolas,'JetBrains Mono',monospace" font-size="17" text-anchor="start" font-weight="700" letter-spacing="2">CASE 03 / ACLY · REDRAWN CHART</text>
+  <rect x="902" y="38" width="246" height="44" rx="22.0" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/><text x="1025.0" y="65.44" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="middle" font-weight="700">REDRAWN / 重绘示意</text>
+  <text x="64" y="124" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="43" text-anchor="start" font-weight="700">HLMs 代谢稳定性：半衰期大幅延长</text>
+  <text x="66" y="164" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="21" text-anchor="start">NDI-091143 → 大环化合物 2 · 人肝微粒体（HLMs）稳定性对比</text>
+  <rect x="54" y="190" width="1092" height="416" rx="28" fill="#0D192A" stroke="#273852" stroke-width="1.5"/>
+  
+    <text x="91" y="236" fill="#E6EDF3" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="start" font-weight="700">HLMs 代谢稳定性 · t½（min）</text>
+    <text x="1084" y="236" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="18" text-anchor="end">人肝微粒体</text>
+    <g stroke="#7288A1" stroke-opacity="0.18" stroke-width="1.5">
+      <path d="M310 260 V531 M527 260 V531 M743 260 V531 M960 260 V531"/>
+    </g>
+    <g fill="#94A3B8" font-family="Consolas,'JetBrains Mono',monospace" font-size="18" text-anchor="middle">
+      <text x="310" y="560">0</text><text x="527" y="560">200</text><text x="743" y="560">400</text><text x="960" y="560">600</text>
+    </g>
+    <text x="88" y="337" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="start" font-weight="700">NDI-091143</text>
+    <rect x="310" y="292" width="4.1" height="54" rx="2" fill="#60A5FA"/>
+    <text x="330" y="327" fill="#60A5FA" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="24" text-anchor="start" font-weight="700">3.36 min</text>
+    <text x="88" y="361" fill="#94A3B8" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="start">阳性对照</text>
+    <text x="88" y="447" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="25" text-anchor="start" font-weight="700">大环化合物 2</text>
+    <text x="88" y="472" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="start">ring-closing 产物</text>
+    <rect x="310" y="402" width="577.1" height="54" rx="10" fill="#2DD4BF" fill-opacity="0.82"/>
+    <text x="912" y="438" fill="#2DD4BF" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="28" text-anchor="start" font-weight="700">531.22 min</text>
+    <path d="M343 333 C627 336 764 362 868 402" fill="none" stroke="#FBBF24" stroke-width="3.5" stroke-dasharray="10 9" marker-end="url(#a3-arrow)"/>
+    <rect x="677" y="333" width="207" height="40" rx="20.0" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.42" stroke-width="1.5"/><text x="780.5" y="359.8" fill="#FBBF24" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="20" text-anchor="middle" font-weight="700">≈ 158× 半衰期</text>
+    <path d="M310 531 H1083" stroke="#7288A1" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="80" y="584" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" text-anchor="start">条形使用同一线性刻度；数值来自文献，教学重绘示意。</text>
+    
+  <text x="64" y="648" fill="#7288A1" font-family="'Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="17" text-anchor="start">依据 Zang et al., J Chem Inf Model 2022 · 数值重绘示意，非原文原图</text>
+</svg>

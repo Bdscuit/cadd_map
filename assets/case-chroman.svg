@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="cc-title cc-desc">
+  <title id="cc-title">色满类 PD-L1 抑制剂案例索引速览：色满双环设计</title>
+  <desc id="cc-desc">深色背景上的色满双环概念线稿，作为色满类 PD-L1 抑制剂案例索引的速览插图；不是论文原图，也不是真实实验数据图。</desc>
+
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18203D"/>
+      <stop offset="0.56" stop-color="#0D1828"/>
+      <stop offset="1" stop-color="#0C1422"/>
+    </linearGradient>
+    <radialGradient id="cc-glow" cx="0.78" cy="0.43" r="0.48">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cc-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#cc-bg)"/>
+  <rect width="800" height="450" fill="url(#cc-dots)"/>
+  <rect width="800" height="450" fill="url(#cc-glow)"/>
+  <rect x="24" y="24" width="752" height="402" rx="20" fill="none" stroke="#423D65" stroke-width="1.25" stroke-dasharray="6 10"/>
+
+  <text x="48" y="70" fill="#B4A0FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.2">CASE 04 / CHROMAN</text>
+  <text x="48" y="126" fill="#E4EEF8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="37" font-weight="700">色满类 PD-L1 抑制剂</text>
+  <text x="48" y="162" fill="#A9BED3" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="20">构象限制关环与手性预测 · 案例索引速览</text>
+
+  <!-- 抽象双环概念线稿：仅作案例主题速览，不代表真实化合物结构或构象。 -->
+  <g transform="translate(550 88)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m25 21 43-5 23 36-22 39-44 4-26-35Z" stroke="#A78BFA" stroke-width="2.4"/>
+    <path d="m91 16 35 23-5 43-36 20-16-17 1-42Z" stroke="#60A5FA" stroke-width="2.2"/>
+    <path d="m38 31 24 15-12 24M102 34l-7 26 16 12" stroke="#A78BFA" stroke-width="1.7"/>
+    <path d="M132 82h22M25 21 8 3M-2 65l-17 8M113 140l10 19" stroke="#2DD4BF" stroke-width="2"/>
+    <circle cx="25" cy="21" r="5" fill="#A78BFA"/>
+    <circle cx="132" cy="82" r="5" fill="#60A5FA"/>
+    <circle cx="91" cy="16" r="4" fill="#FBBF24"/>
+    <circle cx="-2" cy="65" r="4" fill="#2DD4BF"/>
+  </g>
+
+  <g>
+    <rect x="48" y="338" width="226" height="42" rx="21" fill="#0A1522" stroke="#4A4469" stroke-width="1.2"/>
+    <circle cx="70" cy="359" r="4" fill="#A78BFA"/>
+    <text x="84" y="365" fill="#D7CDFB" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="17" font-weight="700">案例索引速览</text>
+    <text x="48" y="405" fill="#7890A8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13">抽象概念速览，非论文原图；完整图集与来源见详情页。</text>
+  </g>
+</svg>

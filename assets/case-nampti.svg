@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="cn-title cn-desc">
+  <title id="cn-title">NAMPT 抑制剂案例索引速览：结合口袋与配体</title>
+  <desc id="cn-desc">深色背景上的结合口袋与配体概念线稿，作为 NAMPT 抑制剂案例索引的速览插图；不是论文原图，也不是真实实验数据图。</desc>
+
+  <defs>
+    <linearGradient id="cn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#13223A"/>
+      <stop offset="0.56" stop-color="#0D1828"/>
+      <stop offset="1" stop-color="#0C1422"/>
+    </linearGradient>
+    <radialGradient id="cn-glow" cx="0.79" cy="0.41" r="0.46">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cn-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#cn-bg)"/>
+  <rect width="800" height="450" fill="url(#cn-dots)"/>
+  <rect width="800" height="450" fill="url(#cn-glow)"/>
+  <rect x="24" y="24" width="752" height="402" rx="20" fill="none" stroke="#3A4F6B" stroke-width="1.25" stroke-dasharray="6 10"/>
+
+  <text x="48" y="70" fill="#8FC4FF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.2">CASE 02 / NAMPTi</text>
+  <text x="48" y="118" fill="#E4EEF8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="34" font-weight="700">NAMPT 抑制剂 payload 化</text>
+  <text x="48" y="154" fill="#A9BED3" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="20">对接、MD 与溶酶体稳定性改造 · 案例索引速览</text>
+
+  <!-- 抽象口袋与配体概念线稿：只作案例主题速览，不代表论文中的结合模式或叔醇位点。 -->
+  <g transform="translate(532 74)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 15c27-8 57 0 66 24 8 21-1 44-21 59-17 13-40 17-60 8-21-9-30-32-24-54 5-19 18-32 39-37Z" fill="#0B1626" stroke="#60A5FA" stroke-width="2.2"/>
+    <path d="M52 35c17-4 31 4 34 19 3 15-4 31-18 39-14 8-31 4-39-9-9-14-3-33 10-42 4-3 8-5 13-7Z" fill="#102B43" stroke="#2DD4BF" stroke-width="1.6" stroke-dasharray="5 6"/>
+    <circle cx="76" cy="67" r="14" fill="#17242E" stroke="#FBBF24" stroke-width="2"/>
+    <circle cx="104" cy="89" r="5" fill="#FBBF24"/>
+    <path d="M84 77h16M108 89h12M24 27l-8-10M18 103l-12 4"/>
+  </g>
+
+  <g>
+    <rect x="48" y="338" width="226" height="42" rx="21" fill="#0A1522" stroke="#3D526C" stroke-width="1.2"/>
+    <circle cx="70" cy="359" r="4" fill="#60A5FA"/>
+    <text x="84" y="365" fill="#C5DEFA" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="17" font-weight="700">案例索引速览</text>
+    <text x="48" y="405" fill="#7890A8" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13">抽象概念速览，非论文原图；完整图集与来源见详情页。</text>
+  </g>
+</svg>

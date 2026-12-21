@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-compound-library nd-compound-library">
+  <title id="nt-compound-library">化合物库：多孔板与化合物集合</title>
+  <desc id="nd-compound-library">一块多孔板上整齐排布着圆形微孔，少数微孔以亮色表示库中的候选分子。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#FBBF24" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#FBBF24" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#FBBF24" fill-opacity="0.42"/>
+  <g fill="none" stroke="#FBBF24" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="12">
+      <rect x="96" y="92" width="288" height="190" rx="28" fill="#FBBF24" fill-opacity="0.05"/>
+      <rect x="111" y="107" width="258" height="160" rx="18" stroke-width="3" stroke-opacity="0.3"/>
+      <circle cx="157" cy="143" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="218" cy="143" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="279" cy="143" r="17" fill="#FBBF24" fill-opacity="0.92" stroke="none"/><circle cx="340" cy="143" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="157" cy="194" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="218" cy="194" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="279" cy="194" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="340" cy="194" r="17" fill="#FBBF24" fill-opacity="0.92" stroke="none"/><circle cx="157" cy="245" r="17" fill="#FBBF24" fill-opacity="0.92" stroke="none"/><circle cx="218" cy="245" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="279" cy="245" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/><circle cx="340" cy="245" r="17" fill="#FBBF24" fill-opacity="0.1" stroke-width="6" stroke-opacity="0.55"/>
+    </g>
+  </g>
+</svg>

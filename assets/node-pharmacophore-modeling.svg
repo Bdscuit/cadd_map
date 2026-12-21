@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="nt-pharmacophore-modeling nd-pharmacophore-modeling">
+  <title id="nt-pharmacophore-modeling">药效团建模：特征球与分子</title>
+  <desc id="nd-pharmacophore-modeling">一个分子骨架被几个虚线特征球包围，特征球与分子上的节点相连。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+  <rect width="480" height="360" rx="34" fill="#101722"/>
+  <rect x="19" y="19" width="442" height="322" rx="26" fill="none" stroke="#A78BFA" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="34" y="32" width="44" height="8" rx="4" fill="#A78BFA" fill-opacity="0.82"/>
+  <circle cx="94" cy="36" r="4" fill="#A78BFA" fill-opacity="0.42"/>
+  <g fill="none" stroke="#A78BFA" stroke-linecap="round" stroke-linejoin="round">
+    
+    <g stroke-width="10">
+      <circle cx="125" cy="139" r="53" stroke-width="7" stroke-dasharray="12 13" stroke-opacity="0.55" fill="#A78BFA" fill-opacity="0.07"/>
+      <circle cx="336" cy="136" r="55" stroke-width="7" stroke-dasharray="12 13" stroke-opacity="0.55" fill="#A78BFA" fill-opacity="0.07"/>
+      <circle cx="313" cy="255" r="45" stroke-width="7" stroke-dasharray="12 13" stroke-opacity="0.55" fill="#A78BFA" fill-opacity="0.07"/>
+      <polygon points="222.0,137.0 263.6,161.0 263.6,209.0 222.0,233.0 180.4,209.0 180.4,161.0" stroke-width="11"/>
+      <path d="M180 153 L148 161 M265 146 L293 138 M257 219 L288 239 M197 221 L170 242" stroke-width="9"/>
+      <circle cx="127" cy="139" r="13" fill="#A78BFA" stroke="none" fill-opacity="0.96"/>
+      <circle cx="338" cy="136" r="13" fill="#A78BFA" stroke="none" fill-opacity="0.96"/>
+      <circle cx="313" cy="257" r="13" fill="#A78BFA" stroke="none" fill-opacity="0.96"/>
+      <circle cx="222" cy="185" r="8" fill="#A78BFA" stroke="none"/>
+      <path d="M204 171 L242 199 M241 170 L204 199" stroke-width="6" stroke-opacity="0.45"/>
+    </g>
+  </g>
+</svg>
